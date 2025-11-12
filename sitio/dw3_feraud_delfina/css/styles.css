@@ -1,0 +1,141 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@100;200;300;400;500;600&display=swap');
+
+body {
+  background-color: #dbd9c3;
+}
+
+* {
+  margin: 0;
+  font-family: 'Montserrat', sans-serif;
+}
+
+.div-title {
+  background-color: #206770;
+  color: #ffffff;
+  height: 100px;
+}
+
+.navbar {
+  background-color: #206770;
+}
+
+.nav-link {
+  color: rgb(255, 255, 255);
+}
+
+.nav-link:hover {
+  color: #ffffff;
+  text-decoration-line: underline;
+}
+
+a {
+  color: aliceblue;
+  text-decoration: none;
+}
+
+a.links {
+  color: rgb(0, 0, 184);
+  text-decoration: underline;
+}
+
+main {
+  min-height: 90vh;
+  width: 90%;
+  margin: 0 auto;
+}
+
+.card {
+  background-color: transparent;
+  border: 0;
+  margin-bottom: 3rem;
+}
+
+.card-title {
+  font-size: 1.3rem;
+  font-weight: 500;
+}
+
+.card-subtitle {
+  font-size: 1.1rem;
+}
+
+.card-text {
+  font-size: 1rem;
+  margin-bottom: 0.5rem;
+}
+
+.cart {
+  background-color: #206770;
+  padding: 10px;
+  color: aliceblue;
+  border-radius: 5px;
+  font-size: 1.2rem;
+  border: 0;
+  margin-bottom: 0.5rem;
+  margin-right: 0.5rem;
+}
+
+a .cart {
+  font-size: 1.3rem;
+}
+
+.cart-historial{
+  background-color: #206770;
+  padding: 10px;
+  color: aliceblue;
+  border-radius: 5px;
+  font-size: 0.8rem;
+  border: 0;
+
+}
+
+.ingresar {
+  font-size: 1.2rem;
+  padding: 10px 50px;
+}
+
+label {
+  font-size: 1.2rem;
+  font-weight: 500;
+}
+
+button:hover {
+  background-color: #4c4b4b;
+}
+
+.acciones {
+  color: rgb(0, 0, 0);
+  font-weight: 500;
+  text-decoration: underline;
+}
+
+footer {
+  height: 6vh;
+  display: flex;
+  align-items: center;
+  justify-content: end;
+  background-color: #206770;
+  color: aliceblue;
+  padding-right: 2rem;
+}
+
+input[type='text'],
+input[type='email'],
+input[type='tel'],
+input[type='number'] {
+  border: 1px solid #206770;
+  resize: none;
+}
+input::-webkit-outer-spin-button,
+input::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+.ver-contraseña{
+  font-size: 1rem;
+}
+input[type='checkbox']{
+  transform: scale(1.2); 
+  cursor: pointer;
+}
